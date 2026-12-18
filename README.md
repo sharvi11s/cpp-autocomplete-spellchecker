@@ -25,17 +25,20 @@ A low-latency command-line autocomplete and spell-checking engine written in mod
 
 ## Compile & Execute
 
-### bash
+```bash
 git clone https://github.com
 cd cpp-autocomplete-spellchecker
 
+
 g++ -std=c++17 -O3 src/main.cpp src/TrieEngine.cpp -Iinclude -o autocomplete
 ./autocomplete
+```
 
 *(On Windows PowerShell, run .\autocomplete.exe after compiling.)*
 
 ### Project Structure
 
+```text
 cpp-autocomplete-spellchecker/
 ├── data/
 │   └── dictionary.txt      # 370,105 frequency-weighted dictionary entries
@@ -46,10 +49,11 @@ cpp-autocomplete-spellchecker/
 │   └── main.cpp            # Interactive CLI loop & std::chrono latency benchmarks
 ├── .gitignore
 └── README.md
-
+```
 
 ### Sample CLI Output
 
+```text
 Loading dictionary from data/dictionary.txt...
 Loaded 370,105 words in 2.78 s.
 =========================================================
@@ -67,3 +71,4 @@ No exact prefix match. Did you mean (~169 ms):
 
 > :q
 Exiting...
+```
