@@ -21,12 +21,12 @@ A low-latency command-line autocomplete and spell-checking engine written in mod
 
 ### Prerequisites
 
-• A C++17-compatible compiler (g++ 7+ or clang++ 5+)
+- A C++17-compatible compiler (g++ 7+ or clang++ 5+)
 
-## Compile & Execute
+### Compile & Execute
 
 ```bash
-git clone https://github.com
+git clone [https://github.com](https://github.com/sharvi11s/cpp-autocomplete-spellchecker.git)
 cd cpp-autocomplete-spellchecker
 
 
