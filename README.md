@@ -19,7 +19,7 @@ A low-latency command-line autocomplete and spell-checking engine written in mod
 ## Build & Run
 
 
-Prerequisites
+**Prerequisites**
 
 • A C++17-compatible compiler (g++ 7+ or clang++ 5+)
 
