@@ -16,4 +16,47 @@ A low-latency command-line autocomplete and spell-checking engine written in mod
 | **Prefix Autocomplete** | Trie Traversal + DFS + Min-Heap | O(L + M log K) | **< 0.01 ms** |
 | **Spell-Check Fallback** | Pruned 2D Dynamic Programming | O(N · L1 · L2) | **~169 ms** |
 
-## Build & Run
+**Build & Run**
+
+
+Prerequisites
+
+• A C++17-compatible compiler (g++ 7+ or clang++ 5+)
+
+Compile & Execute
+
+bash
+git clone https://github.com
+cd cpp-autocomplete-spellchecker
+
+g++ -std=c++17 -O3 src/main.cpp src/TrieEngine.cpp -Iinclude -o autocomplete
+./autocomplete
+Use code with caution.
+(On Windows PowerShell, run .\autocomplete.exe after compiling.)
+
+Project Structure
+
+Show Code
+Download diagram SVG
+
+Sample CLI Output
+
+text
+Loading dictionary from data/dictionary.txt...
+Loaded 370,105 words in 2.78 s.
+=========================================================
+Type a prefix to autocomplete (or ':q' to quit):
+> app
+Autocomplete suggestions (< 0.01 ms):
+  1. apple
+  2. application
+  3. apply
+
+> applz
+No exact prefix match. Did you mean (~169 ms):
+  * apply
+  * apple
+
+> :q
+Exiting...
+Use code with caution.
