@@ -16,7 +16,7 @@ A low-latency command-line autocomplete and spell-checking engine written in mod
 | **Prefix Autocomplete** | Trie Traversal + DFS + Min-Heap | O(L + M log K) | **< 0.01 ms** |
 | **Spell-Check Fallback** | Pruned 2D Dynamic Programming | O(N · L1 · L2) | **~169 ms** |
 
-**Build & Run**
+## Build & Run
 
 
 Prerequisites
